@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>API Test</h1>
+    <script>
+        async function testAPI() {
+            const url = 'https://cors-anywhere.herokuapp.com/https://api.genius.com/search?q=balidan%20balen';
+            const response = await fetch(url, {
+                headers: {
+                    'Authorization': 'Bearer Ox02tdMQEQc31iMLllzIVW_6wjkzSRGx7GdyXcWpfrVhA7aqioMXnUA73NBoesuJ'
+                }
+            });
+            const data = await response.json();
+            console.log(data);
+        }
+        testAPI();
+    </script>
+</body>
+</html>
